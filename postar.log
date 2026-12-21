@@ -3611,3 +3611,7 @@
 [2026-12-21T22:10:31.310Z] [conta2] FALHOU video_6: {"message":"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.","code":190,"type":"OAuthException","error_subcode":460,"fbtrace_id":"AA5XmDvhIQebo-Hv7rs4nWW"}
 [2026-12-21T22:10:31.529Z] [conta2] Métricas não atualizaram: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.
 [2026-12-21T22:10:31.785Z] [conta2] Aviso "[conta2] Falha ao postar" já está aberto.
+[2026-12-21T23:10:27.956Z] [conta2] Postando video_6 (lote 1, post 6/12)
+[2026-12-21T23:10:28.212Z] [conta2] FALHOU video_6: {"message":"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.","code":190,"type":"OAuthException","error_subcode":460,"fbtrace_id":"AYCKUT2r_3Plx5a4pKMzEwx"}
+[2026-12-21T23:10:28.371Z] [conta2] Métricas não atualizaram: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.
+[2026-12-21T23:10:28.568Z] [conta2] Aviso "[conta2] Falha ao postar" já está aberto.
